@@ -1,4 +1,4 @@
-[LIT RF Wiki](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/LIT-RF-wiki)
+[LIT RF Wiki](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/0.-LIT-RF-wiki)
 
 [Notes page](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/Notes)
 
