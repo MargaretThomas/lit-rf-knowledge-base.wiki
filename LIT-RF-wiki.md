@@ -1,1 +1,3 @@
 All notes, ideas, roadmaps etc will be recorded here.
+
+[Notes page](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/Notes)
