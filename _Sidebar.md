@@ -6,4 +6,4 @@
 
 [Tech knowledge base](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/4.-Tech-knowledge-base)
 
-[Tech knowledge base](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/Version-tracking)
+[Version tracking](https://github.com/MargaretThomas/lit-rf-knowledge-base/wiki/Version-tracking)
